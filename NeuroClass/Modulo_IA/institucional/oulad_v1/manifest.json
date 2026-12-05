@@ -1,0 +1,95 @@
+{
+  "package_version": "oulad-2026.12.03",
+  "source_experiment": "exp_20261203T150110828457Z_bce0_cabb2c96be62",
+  "schema_version": "oulad_mlp_candidates_v1",
+  "keys": [
+    "id_student",
+    "code_module_code",
+    "code_presentation_code"
+  ],
+  "semantic_enrollment_key": [
+    "id_student",
+    "code_module",
+    "code_presentation"
+  ],
+  "control_mappings": {
+    "code_module_code": {
+      "0": "AAA",
+      "1": "BBB",
+      "2": "CCC",
+      "3": "DDD",
+      "4": "EEE",
+      "5": "FFF",
+      "6": "GGG"
+    },
+    "code_presentation_code": {
+      "0": "2013B",
+      "1": "2013J",
+      "2": "2014B",
+      "3": "2014J"
+    }
+  },
+  "period_column": "periodo_global",
+  "target": "evadiu_proximo_periodo",
+  "label_delay_periods": 1,
+  "features": [
+    "assessment_submission_rate",
+    "assessments_pending",
+    "late_submission_fraction_missing",
+    "assessments_submitted",
+    "submissions_with_known_due_date",
+    "access_recency_days",
+    "assessments_submitted_due",
+    "mean_clicks_period_missing",
+    "access_recency_missing",
+    "mean_clicks_accumulated_missing",
+    "active_days_period",
+    "distinct_activity_types_period",
+    "active_days_accumulated"
+  ],
+  "architecture": [
+    13,
+    21,
+    1
+  ],
+  "threshold": 0.12823721682779368,
+  "risk_bands": {
+    "q30": 0.027152772536528137,
+    "q70": 0.03630678113208786
+  },
+  "training_policy": {
+    "hidden_layers": 1,
+    "hidden_neurons_formula": "ceil(1.5 * (inputs + outputs))",
+    "hidden_activation": "tanh",
+    "output_activation": "sigmoid",
+    "loss": "binary_cross_entropy",
+    "weighted_bce": false,
+    "learning_rate_initial": 0.01,
+    "learning_rate_retraining": 0.001,
+    "momentum": 0.0,
+    "update_strategy": "minibatch",
+    "batch_size": 4,
+    "max_epochs": 1000,
+    "validation_loss_target": 1e-07,
+    "patience": 100,
+    "min_delta": 0.0
+  },
+  "promotion_policy": {
+    "recent_fraction": 0.5,
+    "historical_fraction": 0.5,
+    "minimum_recent_samples": 10,
+    "minimum_validation_samples": 10,
+    "minimum_promotion_samples": 20,
+    "minimum_validation_improvement": 0.0,
+    "retain_previous_without_improvement": true
+  },
+  "limitations": [
+    "Score não calibrado",
+    "Publicação temporal das notas não existe no OULAD",
+    "Recall adaptativo observado inferior ao estático na simulação de referência"
+  ],
+  "artifacts": {
+    "normalizer.json": "8b05473b41581088a34955e4c5880fe2542182966d713614343cdeca5a07fe55",
+    "model.npz": "95c69d58f37da88a1bbfcff113d7fa24547306de19106f7c87b944b243406407"
+  }
+}

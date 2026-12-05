@@ -1,0 +1,72 @@
+{
+  "clip": true,
+  "bounds": {
+    "assessment_submission_rate": [
+      0.0,
+      1.0
+    ],
+    "assessments_pending": [
+      0.0,
+      2.0
+    ],
+    "late_submission_fraction_missing": [
+      0.0,
+      1.0
+    ],
+    "assessments_submitted": [
+      0.0,
+      4.0
+    ],
+    "submissions_with_known_due_date": [
+      0.0,
+      4.0
+    ],
+    "access_recency_days": [
+      0.0,
+      47.0
+    ],
+    "assessments_submitted_due": [
+      0.0,
+      2.0
+    ],
+    "mean_clicks_period_missing": [
+      0.0,
+      1.0
+    ],
+    "access_recency_missing": [
+      0.0,
+      1.0
+    ],
+    "mean_clicks_accumulated_missing": [
+      0.0,
+      1.0
+    ],
+    "active_days_period": [
+      0.0,
+      30.0
+    ],
+    "distinct_activity_types_period": [
+      0.0,
+      12.0
+    ],
+    "active_days_accumulated": [
+      0.0,
+      48.0
+    ]
+  },
+  "sources": {
+    "assessment_submission_rate": "theoretical",
+    "assessments_pending": "initial_training_sample",
+    "late_submission_fraction_missing": "theoretical_binary",
+    "assessments_submitted": "initial_training_sample",
+    "submissions_with_known_due_date": "initial_training_sample",
+    "access_recency_days": "initial_training_sample",
+    "assessments_submitted_due": "initial_training_sample",
+    "mean_clicks_period_missing": "theoretical_binary",
+    "access_recency_missing": "theoretical_binary",
+    "mean_clicks_accumulated_missing": "theoretical_binary",
+    "active_days_period": "theoretical",
+    "distinct_activity_types_period": "initial_training_sample",
+    "active_days_accumulated": "initial_training_sample"
+  }
+}
